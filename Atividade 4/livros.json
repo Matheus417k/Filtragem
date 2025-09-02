@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "titulo": "O pequen principe",
+        "autor": "Antoine de Saint-Exupéry",
+        "ano": 1943
+    },
+    {
+        "id": 2,
+        "titulo": "50 tons de cinza",
+        "autor": "E. L. James",
+        "ano": 2011
+    },
+    {
+        "id": 3,
+        "titulo": "Até o ultimo homem",
+        "autor": "Andrew Knight",
+        "ano":2016
+
+    },
+    {
+        "id": 4,
+        "titulo": "Percy jackson",
+        "autor":"Rick Riordan",
+        "ano": 2012
+        
+    },
+    {
+        "id": 5,
+        "titulo": "Como fazer amigos e influenciar pessoas",
+        "autor":"Dale Carnegie",
+        "ano": 1936
+    }
+]
